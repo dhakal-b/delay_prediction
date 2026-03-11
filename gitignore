@@ -1,0 +1,22 @@
+# Data
+*.csv
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs
+*.png
+*.docx
